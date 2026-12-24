@@ -27,4 +27,4 @@ Work from my M.Sc. in Computer Science and Engineering at Politecnico di Milano 
 | [group-monitoring-mobile-iot](https://github.com/Politecnico-Di-Milano-CSE/group-monitoring-mobile-iot) | Proximity-based group monitoring with Contiki-NG, MQTT and Node-RED | Networked Software for Distributed Systems |
 | [iot-challenges](https://github.com/Politecnico-Di-Milano-CSE/iot-challenges) | Power consumption, CoAP and MQTT traffic analysis, and Node-RED | Internet of Things |
 
-More about me and my current work: [portfolio](https://icon1cc-github-io.vercel.app) · [GitHub](https://github.com/Icon1cc) · [LinkedIn](https://www.linkedin.com/in/icon1c/)
+More about me and my current work: [portfolio](https://icon1cc-github-io.vercel.app) · [LinkedIn](https://www.linkedin.com/in/icon1c/)
